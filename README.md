@@ -35,4 +35,4 @@ The pipeline loads a pre-processed, registered binary lesion mask and aligns it 
 Update the file paths in the configuration section of the script and run:
 
 ```python
-python lesion_mapping.py
+python atlas-mapping.py
