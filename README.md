@@ -1,5 +1,7 @@
 # Brain-MRI-Atlas-Mapping: Automated Lesion Localization Tool
 
+This tool has been rigorously tested on the ISLES'24 (Ischemic Stroke Lesion Segmentation) dataset for precise infarct localization.
+
 ## Overview
 This repository contains a robust Python framework designed for the automated localization and quantification of brain lesions (e.g., ischemic stroke infarcts) using standard neuroimaging atlases.
 
