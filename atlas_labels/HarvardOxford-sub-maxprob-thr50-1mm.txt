@@ -1,0 +1,21 @@
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 0 - Left Cerebral White Matter  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 1 - Left Cerebral Cortex  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 2 - Left Lateral Ventricle  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 3 - Left Thalamus  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 4 - Left Caudate  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 5 - Left Putamen  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 6 - Left Pallidum  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 7 - Brain-Stem  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 8 - Left Hippocampus  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 9 - Left Amygdala  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 10 - Left Accumbens  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 11 - Right Cerebral White Matter  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 12 - Right Cerebral Cortex  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 13 - Right Lateral Ventricle  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 14 - Right Thalamus  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 15 - Right Caudate  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 16 - Right Putamen  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 17 - Right Pallidum  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 18 - Right Hippocampus  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 19 - Right Amygdala  
+Atlas: HarvardOxford-sub-maxprob-thr50-1mm.nii, Label: 20 - Right Accumbens  

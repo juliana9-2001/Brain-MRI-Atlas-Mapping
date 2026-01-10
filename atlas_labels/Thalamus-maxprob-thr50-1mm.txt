@@ -1,0 +1,7 @@
+Atlas: Thalamus-maxprob-thr50-1mm.nii, Label: 0 - Primary motor
+Atlas: Thalamus-maxprob-thr50-1mm.nii, Label: 1 - Sensory
+Atlas: Thalamus-maxprob-thr50-1mm.nii, Label: 2 - Occipital
+Atlas: Thalamus-maxprob-thr50-1mm.nii, Label: 3 - Pre-frontal
+Atlas: Thalamus-maxprob-thr50-1mm.nii, Label: 4 - Pre-motor
+Atlas: Thalamus-maxprob-thr50-1mm.nii, Label: 5 - Posterior parietal
+Atlas: Thalamus-maxprob-thr50-1mm.nii, Label: 6 - Temporal

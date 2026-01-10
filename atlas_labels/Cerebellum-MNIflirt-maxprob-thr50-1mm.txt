@@ -1,0 +1,28 @@
+Label: 0  Left I-IV
+Label: 1  Right I-IV
+Label: 2  Left V
+Label: 3  Right V
+Label: 4  Left VI
+Label: 5  Vermis VI
+Label: 6  Right VI
+Label: 7  Left Crus I
+Label: 8  Vermis Crus I
+Label: 9  Right Crus I
+Label: 10 Left Crus II
+Label: 11 Vermis Crus II
+Label: 12 Right Crus II
+Label: 13 Left VIIb
+Label: 14 Vermis VIIb
+Label: 15 Right VIIb
+Label: 16 Left VIIIa
+Label: 17 Vermis VIIIa
+Label: 18 Right VIIIa
+Label: 19 Left VIIIb
+Label: 20 Vermis VIIIb
+Label: 21 Right VIIIb
+Label: 22 Left IX
+Label: 23 Vermis IX
+Label: 24 Right IX
+Label: 25 Left X
+Label: 26 Vermis X
+Label: 27 Right X

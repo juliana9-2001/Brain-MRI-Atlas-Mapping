@@ -1,0 +1,51 @@
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 0 - Unclassified  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 1 - Middle cerebellar peduncle  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 2 - Pontine crossing tract (a part of MCP)  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 3 - Genu of corpus callosum  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 4 - Body of corpus callosum  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 5 - Splenium of corpus callosum  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 6 - Fornix (column and body of fornix)  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 7 - Corticospinal tract R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 8 - Corticospinal tract L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 9 - Medial lemniscus R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 10 - Medial lemniscus L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 11 - Inferior cerebellar peduncle R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 12 - Inferior cerebellar peduncle L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 13 - Superior cerebellar peduncle R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 14 - Superior cerebellar peduncle L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 15 - Cerebral peduncle R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 16 - Cerebral peduncle L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 17 - Anterior limb of internal capsule R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 18 - Anterior limb of internal capsule L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 19 - Posterior limb of internal capsule R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 20 - Posterior limb of internal capsule L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 21 - Retrolenticular part of internal capsule R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 22 - Retrolenticular part of internal capsule L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 23 - Anterior corona radiata R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 24 - Anterior corona radiata L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 25 - Superior corona radiata R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 26 - Superior corona radiata L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 27 - Posterior corona radiata R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 28 - Posterior corona radiata L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 29 - Posterior thalamic radiation (include optic radiation) R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 30 - Posterior thalamic radiation (include optic radiation) L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 31 - Sagittal stratum (include inferior longitudinal fasciculus and inferior fronto-occipital fasciculus) R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 32 - Sagittal stratum (include inferior longitudinal fasciculus and inferior fronto-occipital fasciculus) L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 33 - External capsule R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 34 - External capsule L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 35 - Cingulum (cingulate gyrus) R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 36 - Cingulum (cingulate gyrus) L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 37 - Cingulum (hippocampus) R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 38 - Cingulum (hippocampus) L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 39 - Fornix (cres) / Stria terminalis (cannot be resolved with current resolution) R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 40 - Fornix (cres) / Stria terminalis (cannot be resolved with current resolution) L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 41 - Superior longitudinal fasciculus R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 42 - Superior longitudinal fasciculus L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 43 - Superior fronto-occipital fasciculus (could be part of anterior internal capsule) R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 44 - Superior fronto-occipital fasciculus (could be part of anterior internal capsule) L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 45 - Inferior fronto-occipital fasciculus R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 46 - Inferior fronto-occipital fasciculus L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 47 - Uncinate fasciculus R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 48 - Uncinate fasciculus L  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 49 - Tapetum R  
+Atlas: JHU-ICBM-labels-1mm.nii, Label: 50 - Tapetum L  

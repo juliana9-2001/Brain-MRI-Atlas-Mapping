@@ -1,0 +1,4 @@
+Atlas: striatum-structural-1mm.nii, Label: 0 - *.*.*.*.*
+Atlas: striatum-structural-1mm.nii, Label: 1 - ventral-striatum
+Atlas: striatum-structural-1mm.nii, Label: 2 - putamen
+Atlas: striatum-structural-1mm.nii, Label: 3 - caudate

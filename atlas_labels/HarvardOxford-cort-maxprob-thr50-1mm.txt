@@ -1,0 +1,48 @@
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 0  Frontal Pole  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 1  Insular Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 2  Superior Frontal Gyrus  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 3  Middle Frontal Gyrus  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 4  Inferior Frontal Gyrus, pars triangularis  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 5  Inferior Frontal Gyrus, pars opercularis  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 6  Precentral Gyrus  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 7  Temporal Pole  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 8  Superior Temporal Gyrus, anterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 9  Superior Temporal Gyrus, posterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 10 Middle Temporal Gyrus, anterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 11 Middle Temporal Gyrus, posterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 12 Middle Temporal Gyrus, temporooccipital part  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 13 Inferior Temporal Gyrus, anterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 14 Inferior Temporal Gyrus, posterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 15 Inferior Temporal Gyrus, temporooccipital part  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 16 Postcentral Gyrus  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 17 Superior Parietal Lobule  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 18 Supramarginal Gyrus, anterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 19 Supramarginal Gyrus, posterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 20 Angular Gyrus  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 21 Lateral Occipital Cortex, superior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 22 Lateral Occipital Cortex, inferior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 23 Intracalcarine Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 24 Frontal Medial Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 25 Juxtapositional Lobule Cortex (formerly Supplementary Motor Cortex)  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 26 Subcallosal Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 27 Paracingulate Gyrus  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 28 Cingulate Gyrus, anterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 29 Cingulate Gyrus, posterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 30 Precuneous Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 31 Cuneal Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 32 Frontal Orbital Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 33 Parahippocampal Gyrus, anterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 34 Parahippocampal Gyrus, posterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 35 Lingual Gyrus  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 36 Temporal Fusiform Cortex, anterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 37 Temporal Fusiform Cortex, posterior division  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 38 Temporal Occipital Fusiform Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 39 Occipital Fusiform Gyrus  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 40 Frontal Operculum Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 41 Central Opercular Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 42 Parietal Operculum Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 43 Planum Polare  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 44 Heschl's Gyrus (includes H1 and H2)  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 45 Planum Temporale  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 46 Supracalcarine Cortex  
+Atlas: HarvardOxford-cort-maxprob-thr50-1mm.nii, Label: 47 Occipital Pole  
